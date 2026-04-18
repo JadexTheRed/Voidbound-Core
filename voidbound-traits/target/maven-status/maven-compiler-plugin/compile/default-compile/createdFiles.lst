@@ -1,0 +1,11 @@
+com\voidbound\storage\TraitConfigLoader.class
+com\voidbound\traits\admin\ReloadTraitsHandler.class
+com\voidbound\traits\VoidboundTraits.class
+com\voidbound\commands\TraitsCommand.class
+com\voidbound\storage\TraitConfigLoader$LoadResult.class
+com\voidbound\placeholders\VoidboundTraitPlaceholders.class
+com\voidbound\listeners\TraitChatListener.class
+com\voidbound\traits\admin\PinnacleHandler.class
+com\voidbound\listeners\TraitChatListener$CcrHook.class
+com\voidbound\listeners\TraitTagParser.class
+com\voidbound\traits\admin\RemoveTraitHandler.class

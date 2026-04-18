@@ -1,0 +1,23 @@
+name: VoidboundDice
+version: ${project.version}
+main: com.voidbound.dice.VoidboundDice
+api-version: 1.19
+author: VoidboundCore
+description: Dice rolling system with ChatControlRed channel integration
+
+depend:
+  - VoidboundCore
+  - PlaceholderAPI
+
+softdepend:
+  - ChatControl
+
+commands:
+  roll:
+    description: Roll dice with attributes or standard notation
+    usage: /roll <attribute/XdY> [adv/dis N] [vs DC]
+
+permissions:
+  voidbound.dice.roll:
+    description: Allows using the /roll command
+    default: true

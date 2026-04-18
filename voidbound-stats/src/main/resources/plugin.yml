@@ -1,0 +1,53 @@
+name: VoidboundStats
+version: '${project.version}'
+main: com.voidbound.stats.VoidboundStats
+api-version: '1.19'
+description: Character stats system (XP, HP, and PRIME) for the Voidbound PRIME System.
+authors: [Voidbound Staff]
+
+depend:
+  - VoidboundCore
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  xp:
+    description: XP management system
+    usage: /xp <check|cooldown> [args]
+    permission: xp.use
+  hp:
+    description: HP management system
+    usage: /hp <check|set|damage|heal> [amount]
+    permission: hp.use
+  heal:
+    description: Heal a player's HP
+    usage: /heal <player> <amount>
+    permission: hp.heal
+  prime:
+    description: View and manage PRIME attributes
+    usage: /prime <check|overflow> [args]
+    permission: prime.use
+
+permissions:
+  xp.use:
+    description: Allows checking XP and viewing cooldowns
+    default: true
+  xp.admin:
+    description: Allows admin XP operations (set, add, reset, cooldown reset)
+    default: op
+  hp.use:
+    description: Allows use of /hp check, damage, heal
+    default: true
+  hp.admin:
+    description: Allows /hp set, /hp add (admin HP overrides)
+    default: op
+  hp.heal:
+    description: Allows /heal <player> <amount> command
+    default: op
+  prime.use:
+    description: Allows use of /prime check, /prime set (manual mode), /prime overflow
+    default: true
+  prime.admin:
+    description: Allows admin PRIME operations (checkprime, prime set/reset/resetoverflow)
+    default: op

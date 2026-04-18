@@ -1,0 +1,76 @@
+# VoidboundCore Configuration
+
+# SQLite database filename (stored in plugin data folder)
+database-file: voidbound.db
+
+# Maximum number of character profiles per player
+max-profiles-per-player: 2
+
+# Timezone for all weekly Sunday resets (XP cooldowns, passive heal, trait swap)
+# Used by VoidboundXP and VoidboundHP schedulers.
+# Must be a valid Java ZoneId (e.g. "America/New_York", "Europe/London", "UTC")
+weekly-reset-timezone: "America/New_York"
+
+# Character name length limits (in characters)
+name-length-limits:
+  profile-name: 20      # Profile slot name (default, TestChar, etc.)
+  character-name: 64    # Character RP name
+  title: 32             # Character title
+  faction: 64           # Faction affiliation
+
+# Maximum display length for TAB list / nameplates (0 = no truncation)
+# Long character names/titles/factions will be truncated with "..." in placeholders
+# Storage is not affected - only the PAPI placeholder output is truncated
+# Example: "Lord Commander Alexander..." (20 chars)
+tab-display-max-length: 20
+
+# Trait purchase costs (indexed by total purchased count: 0-13)
+# Cost for purchasing trait #N is trait-purchase-costs[N]
+trait-purchase-costs:
+  - 0    # 1st trait (free)
+  - 2    # 2nd trait
+  - 6    # 3rd trait
+  - 10   # 4th trait
+  - 14   # 5th trait
+  - 18   # 6th trait
+  - 24   # 7th trait
+  - 32   # 8th trait
+  - 40   # 9th trait
+  - 48   # 10th trait
+  - 56   # 11th trait
+  - 64   # 12th trait
+  - 80   # 13th trait
+  - 128  # 14th trait (pinnacle - if ever purchasable)
+
+# Trait slot unlock costs (slots 1-5 are free, indexed by slot number: 6-13)
+# Cost for unlocking slot N is trait-slot-costs[N-6]
+trait-slot-costs:
+  - 12   # Slot 6
+  - 16   # Slot 7
+  - 20   # Slot 8
+  - 24   # Slot 9
+  - 28   # Slot 10
+  - 32   # Slot 11
+  - 40   # Slot 12
+  - 64   # Slot 13
+
+# Maximum XP that can be earned per week from events
+max-weekly-xp: 10
+
+# Passive HP healing thresholds (applied daily at reset)
+# Characters at/below threshold-low heal up to threshold-low
+# Characters at/below threshold-high heal up to threshold-high
+# Characters above threshold-high heal up to max HP
+passive-heal-threshold-low: 4
+passive-heal-threshold-high: 8
+
+# ChatControlRed RP channels (used by Events and Dice systems)
+# Only these channels allow RP-related commands and count for event XP
+rp-channels:
+  - "Say"
+  - "Whisper"
+  - "Combat"
+  - "DM Event"
+  - "Quiet"
+  - "Shout"
+  - "Event"

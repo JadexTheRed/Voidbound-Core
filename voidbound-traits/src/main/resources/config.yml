@@ -1,0 +1,22 @@
+# VoidboundTraits configuration
+
+# Trait purchase cost table.
+# Indexed by total traits already purchased (0-based).
+# Entry 0 = cost of the 1st trait, entry 1 = cost of the 2nd trait, etc.
+# The last entry is used for any purchase count that exceeds the table length.
+purchase-costs: [0, 2, 6, 10, 14, 18, 24, 32, 40, 48, 56, 64, 80, 128]
+
+# Slot unlock cost table.
+# Slots 1-5 are always free. This table covers slots 6-13 (8 entries).
+# Index 0 = cost to unlock slot 6, index 7 = cost to unlock slot 13.
+slot-costs: [12, 16, 20, 24, 28, 32, 40, 64]
+
+# Maximum number of trait slots a profile can unlock.
+# Slots 1-5 are free; slots 6 through max-slots cost XP (see slot-costs).
+max-trait-slots: 13
+
+# Swap cost in XP. Applies per swap operation (once per weekly reset).
+swap-cost: 2
+
+# Swap cooldown in days. Resets on the weekly Sunday reset.
+swap-cooldown-days: 7

@@ -1,0 +1,48 @@
+name: VoidboundCore
+version: '${project.version}'
+main: com.voidbound.profiles.VoidboundCore
+api-version: '1.19'
+description: Core system for the Voidbound PRIME System. Profiles, origins, and shared database.
+authors: [Voidbound Staff]
+
+softdepend:
+  - PlaceholderAPI
+  - ChatControlRed
+  - WorldGuard
+
+commands:
+  character:
+    description: Manage your character profiles
+    usage: /character <profile|list|info|set> [args]
+    aliases: [char]
+    permission: character.use
+  vbadmin:
+    description: Voidbound admin utilities
+    usage: /vbadmin <status|reload|resetprofile|renameprofile|viewprofile|deleteprofile|xplog|clearxplog|sethp|removetrait|pinnacle|migratetraits|reloadtraits> [args]
+    permission: vb.admin
+
+permissions:
+  character.use:
+    description: Allows use of /character commands (profile management)
+    default: true
+  vb.admin:
+    description: Allows use of /vbadmin commands
+    default: op
+  vb.admin.reload:
+    description: Allows /vbadmin reload to hot-reload config files
+    default: op
+  xp.event:
+    description: Parent permission for awarding event XP (defined for VoidboundEvents)
+    default: op
+    children:
+      xp.event.player: true
+      xp.event.staff: true
+  xp.event.player:
+    description: Allows awarding player event XP (2 XP, 7-day cooldown) - VoidboundEvents
+    default: op
+  xp.event.staff:
+    description: Allows awarding staff event XP (4 XP, 7-day cooldown) - VoidboundEvents
+    default: op
+  traits.use:
+    description: Allows use of /traits command - VoidboundTraits
+    default: true

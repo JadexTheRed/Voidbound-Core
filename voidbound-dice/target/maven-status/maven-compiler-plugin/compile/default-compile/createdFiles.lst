@@ -1,0 +1,5 @@
+com\voidbound\dice\VoidboundDice.class
+com\voidbound\dice\DiceRoller$RollResult.class
+com\voidbound\dice\DiceRoller.class
+com\voidbound\dice\ChatControlRedHook.class
+com\voidbound\dice\RollCommand.class

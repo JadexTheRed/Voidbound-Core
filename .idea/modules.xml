@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/voidbound-api/voidbound-api.iml" filepath="$PROJECT_DIR$/voidbound-api/voidbound-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-core/voidbound-core.iml" filepath="$PROJECT_DIR$/voidbound-core/voidbound-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-dice/voidbound-dice.iml" filepath="$PROJECT_DIR$/voidbound-dice/voidbound-dice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-events/voidbound-events.iml" filepath="$PROJECT_DIR$/voidbound-events/voidbound-events.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-initiative/voidbound-initiative.iml" filepath="$PROJECT_DIR$/voidbound-initiative/voidbound-initiative.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-profiles/voidbound-profiles.iml" filepath="$PROJECT_DIR$/voidbound-profiles/voidbound-profiles.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-stats/voidbound-stats.iml" filepath="$PROJECT_DIR$/voidbound-stats/voidbound-stats.iml" />
+      <module fileurl="file://$PROJECT_DIR$/voidbound-traits/voidbound-traits.iml" filepath="$PROJECT_DIR$/voidbound-traits/voidbound-traits.iml" />
+    </modules>
+  </component>
+</project>

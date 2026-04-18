@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="voidbound-dice" />
+        <module name="voidbound-events" />
+        <module name="voidbound-api" />
+        <module name="voidbound-traits" />
+        <module name="voidbound-profiles" />
+        <module name="voidbound-core" />
+        <module name="voidbound-initiative" />
+        <module name="voidbound-stats" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="voidbound-hp" target="17" />
+      <module name="voidbound-plugin" target="17" />
+      <module name="voidbound-prime" target="17" />
+      <module name="voidbound-profiles" target="17" />
+      <module name="voidbound-xp" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

@@ -1,0 +1,22 @@
+name: VoidboundTraits
+version: '${project.version}'
+main: com.voidbound.traits.VoidboundTraits
+api-version: '1.19'
+description: Trait system for the Voidbound PRIME System.
+authors: [Voidbound Staff]
+
+depend:
+  - VoidboundCore
+
+softdepend:
+  - VoidboundXP
+  - VoidboundHP
+  - PlaceholderAPI
+  - ChatControlRed
+
+commands:
+  traits:
+    description: Trait database and management
+    usage: /traits <database|list|purchase|swap|slots|unlock|info|share> [args]
+    aliases: [trait]
+    permission: traits.use

@@ -1,0 +1,35 @@
+name: VoidboundInitiative
+version: 1.0.0
+main: com.voidbound.initiative.InitiativePlugin
+api-version: '1.21'
+depend: [VoidboundCore]
+author: Voidbound
+description: Initiative tracker for combat encounters
+
+commands:
+  initiative:
+    description: Manage combat initiative
+    usage: |
+      /initiative start [name] [--invite-only] - Start a new initiative session
+      /initiative list - List all active sessions
+      /initiative join [name] - Join an active session
+      /initiative invite <character> - Invite a character to your session
+      /initiative leave - Leave the current session
+      /initiative roll <result> - Register your initiative roll
+      /initiative next - End your turn and advance to next player
+      /initiative status - Show current turn order
+      /initiative end - End the entire session
+      Admin commands:
+      /initiative order - Manually sort participants by initiative
+      /initiative kick <player> - Remove a player from the session
+      /initiative reroll <player> <result> - Set someone's initiative
+    aliases: [init, combat]
+    permission: initiative.use
+
+permissions:
+  initiative.use:
+    description: Use basic initiative commands
+    default: true
+  initiative.admin:
+    description: Admin commands (reroll, force end)
+    default: op

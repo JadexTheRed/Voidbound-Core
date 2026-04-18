@@ -1,0 +1,63 @@
+# Origin definitions for the Voidbound PRIME System
+# Loaded by VoidboundCore and queryable via VoidboundAPI.getOrigin(key)
+#
+# Each origin defines:
+#   display_name: Display name shown in UIs
+#   base_hp: Base hit points for new characters
+#   base_speed: Base movement speed in spaces
+#   trait_selection: How origin traits are selected during character creation
+#                    - "standard": both origin traits are automatically assigned
+#                    - "pick1": player picks 1 trait from an origin-specific pool
+#                    - "pick2": player picks 2 traits from an origin-specific pool
+
+origins:
+  slip:
+    display_name: "Slip"
+    base_hp: 0
+    base_speed: 0
+    trait_selection: "standard"
+    # Special: Reclamation copies stats from another origin
+
+  vheral:
+    display_name: "Vheral"
+    base_hp: 8
+    base_speed: 12
+    trait_selection: "standard"
+
+  dreadspawn:
+    display_name: "Dreadspawn"
+    base_hp: 9
+    base_speed: 11
+    trait_selection: "standard"
+
+  izan:
+    display_name: "Izan"
+    base_hp: 10
+    base_speed: 10
+    trait_selection: "standard"
+
+  automata:
+    display_name: "Automata"
+    base_hp: 12
+    base_speed: 8
+    trait_selection: "pick2"
+    # Player picks 2 from: Mechanized Adaptation, Blitz, Guardian, Precision, Integration, Plating
+
+  tekkorin:
+    display_name: "Tekkorin"
+    base_hp: 11
+    base_speed: 9
+    trait_selection: "standard"
+
+  tellurian:
+    display_name: "Tellurian"
+    base_hp: 9
+    base_speed: 11
+    trait_selection: "standard"
+
+  splice:
+    display_name: "Splice"
+    base_hp: 10
+    base_speed: 10
+    trait_selection: "pick1"
+    # Player picks 1 Genetic Attunement trait from pool

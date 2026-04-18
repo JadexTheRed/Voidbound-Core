@@ -1,0 +1,1364 @@
+# Voidbound PRIME System - Purchasable Traits
+# 120 total traits: 90 classed + 30 unclassed
+# Source: Extras/prime_extracted.txt
+
+traits:
+  # ============================================================
+  # POWER TRAITS (12 total: 6 unclassed + 6 vagabond)
+  # ============================================================
+
+  # Power Unclassed (6)
+  power_unclassed:1:
+    tree: "power_unclassed"
+    position: 1
+    name: "Unarmed Expertise"
+    description: "You may now add Unarmed to your proficient weapon list. Additionally when you make a successful Melee Strike while having at least 1 hand free you may take a Grapple Action for no Action cost Once per Round."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  power_unclassed:2:
+    tree: "power_unclassed"
+    position: 2
+    name: "Ranged Expertise"
+    description: "You become proficient in all Ranged Weapons. You may now deal 1 additional damage on Ranged Attack Actions Once per Round."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  power_unclassed:3:
+    tree: "power_unclassed"
+    position: 3
+    name: "Accuracy Expertise"
+    description: "You may now apply 1 stack of Advantage to any Attack Tests you make."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  power_unclassed:4:
+    tree: "power_unclassed"
+    position: 4
+    name: "Grappling Expertise"
+    description: "You may now make Grapple Actions even if you have no free hands to do so. When you perform a successful Grapple Action you may deal 1 damage to the target of the Action."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  power_unclassed:5:
+    tree: "power_unclassed"
+    position: 5
+    name: "Melee Expertise"
+    description: "You become proficient in all Melee Weapons. You may now deal 1 additional damage on Melee Attack Actions made with 1 handed weapons and 2 additional damage with 2 handed weapons."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  power_unclassed:6:
+    tree: "power_unclassed"
+    position: 6
+    name: "Opportunity Expertise"
+    description: "When a Character would trigger an Opportunity Attack you may do so Once per Round without using a Reaction to do so."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Vagabond (6)
+  vagabond:1:
+    tree: "vagabond"
+    position: 1
+    name: "Momentum Strike"
+    description: "You may now force the target of a Melee Attack you make to move up to 1 plus your Power spaces in any horizontal direction even if you fail the Attack Test."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vagabond:2:
+    tree: "vagabond"
+    position: 2
+    name: "Retribution Strike"
+    description: "You may now take an Opportunity Attack when they are dealt damage. This Attack must be directed at the source of the damage if they are within range to do so."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vagabond:3:
+    tree: "vagabond"
+    position: 3
+    name: "Rending Strike"
+    description: "You may now choose to deal plus 2 damage against Characters benefiting from a Personal Shield or Energized Barrier when you hit with a Melee Attack. Additionally you deal plus 3 damage against Durability and Vehicles."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vagabond:4:
+    tree: "vagabond"
+    position: 4
+    name: "Sweeping Strike"
+    description: "You may now take 2 Actions on your turn to make a Melee Attack Action against any number of Characters within your Melee Range."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vagabond:5:
+    tree: "vagabond"
+    position: 5
+    name: "Feint Strike"
+    description: "You may now apply Disadvantage to any Evade Tests a Character makes against your Melee Attack Actions. Additionally any time a Character would use a Technique or Equipment to apply Disadvantage to your Melee Attacks you may reduce the amount by 1."
+    prime_attribute: "power"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vagabond:6:
+    tree: "vagabond"
+    position: 6
+    name: "Execution Strike"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. When you deal damage that crosses a Characters Health Threshold you may force that Character to make an Endurance Save. On a failed Save the Character takes 4 unavoidable damage and must make the Save again. If this Trait would put the Character to 0 you may choose to kill them or leave them Stabilized. You may only attempt to do this Once per Character per Session."
+    prime_attribute: "power"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # REFLEX TRAITS (24 total: 6 unclassed + 18 classed)
+  # ============================================================
+
+  # Reflex Unclassed (6)
+  reflex_unclassed:1:
+    tree: "reflex_unclassed"
+    position: 1
+    name: "Speed Training"
+    description: "You now gain 2 maximum Speed."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 2
+
+  reflex_unclassed:2:
+    tree: "reflex_unclassed"
+    position: 2
+    name: "Retreat Training"
+    description: "When you take a Retreat Action you may move 3 spaces for every Speed spent instead of 2. Any Attacks made against you while Retreating have their DV increased by 1 for every 6 spaces away you are from the attacking Character."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  reflex_unclassed:3:
+    tree: "reflex_unclassed"
+    position: 3
+    name: "Shelter Training"
+    description: "When you take a Shelter Action it now provides 2 stacks of Disadvantage on Attack Tests against you instead of 1."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  reflex_unclassed:4:
+    tree: "reflex_unclassed"
+    position: 4
+    name: "Dash Training"
+    description: "You may take a Dash Action for no Action cost twice per Encounter."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  reflex_unclassed:5:
+    tree: "reflex_unclassed"
+    position: 5
+    name: "Regroup Training"
+    description: "When you take a Regroup Action you may allow the Character selected to move 1 space for every Speed spent instead of every 2 Speed."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  reflex_unclassed:6:
+    tree: "reflex_unclassed"
+    position: 6
+    name: "Pursuit Training"
+    description: "When you take a Pursuit Action the difficulty is reduced by 3. Additionally you gain Advantage on initiative Tests made due to a Pursuit Action."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Marksman (6)
+  marksman:1:
+    tree: "marksman"
+    position: 1
+    name: "Aimed Shot"
+    description: "You may now take 2 Actions on your turn to make a Ranged Attack Action with 2 stacks of Advantage which deals 2 additional damage."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  marksman:2:
+    tree: "marksman"
+    position: 2
+    name: "Snap Shot"
+    description: "You may now take Opportunity Attacks against Characters that move within your standard Ranged Attack range as well as when they move into your melee penalty range."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  marksman:3:
+    tree: "marksman"
+    position: 3
+    name: "Trick Shot"
+    description: "You may now shoot at exceptionally small targets and firing against a Sheltered target does not apply Disadvantage to your Ranged Attack Tests. Additionally you deal plus 3 damage against objects with Ranged Attacks."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  marksman:4:
+    tree: "marksman"
+    position: 4
+    name: "Hamstring Shot"
+    description: "When you deal damage to a Character with a Ranged Attack the target must make a Endurance Save. On a failed Save the Character loses 6 maximum Speed until the end of their next turn."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  marksman:5:
+    tree: "marksman"
+    position: 5
+    name: "Rapid Shot"
+    description: "You may now make 1 additional Ranged Attack when you take a Ranged Attack Action. When you do this apply 2 stacks of Disadvantage to the Ranged Attack Action you made."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  marksman:6:
+    tree: "marksman"
+    position: 6
+    name: "Vital Shot"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. When you make a Ranged Attack Action you can apply 2 stacks of Disadvantage to the Attack. On a successful hit the Attack deals 2 additional damage and the target of the Attack needs to make an Endurance Save. On a failed Save the target has 2 stacks of Disadvantage on Tests they make until the start of your next turn."
+    prime_attribute: "reflex"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Motorhead (6)
+  motorhead:1:
+    tree: "motorhead"
+    position: 1
+    name: "System Aptitude"
+    description: "You may now take the Interface Action for a single Action instead of 2. Additionally while manning a Piloting System you may take Actions as if you were manning every System the vehicle has."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  motorhead:2:
+    tree: "motorhead"
+    position: 2
+    name: "Spatial Aptitude"
+    description: "You may use your Speed inside vehicles and in a null gravity zone with no penalties as long as you are within 1 space of a solid object. Additionally while manning a Piloting System you have Advantage on any Reflex Tests made for the vehicle itself."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  motorhead:3:
+    tree: "motorhead"
+    position: 3
+    name: "Specialist Aptitude"
+    description: "You gain a specific vehicle system proficiency that can be changed once every 7 sessions. While within that specific system you gain +2 on Tests made with that system. Additionally while you are manning the Piloting System you gain +1 on Tests made for any other system on the vehicle."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  motorhead:4:
+    tree: "motorhead"
+    position: 4
+    name: "Efficiency Aptitude"
+    description: "You may now use your Reaction to apply 2 stacks of Disadvantage to another Character making a vehicle system Test against your vehicle. Alternatively you may use this Reaction to apply 2 stacks of Advantage to yourself when making a vehicle system Test. Additionally while manning a Piloting System you may use this Trait Once per Round without expending your Reaction."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  motorhead:5:
+    tree: "motorhead"
+    position: 5
+    name: "Autopilot Aptitude"
+    description: "You may now man the Piloting System of a vehicle from any other system on that same vehicle. Additionally if you are manning the Piloting System from within the System itself you gain 1 Action per Round that may only be used on taking vehicle system Actions."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  motorhead:6:
+    tree: "motorhead"
+    position: 6
+    name: "Communication Aptitude"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now take 1 Action on your turn to grant all other Characters within the same vehicle +2 on vehicle system Tests until the start of your next turn. Alternatively if you are the only Character within the vehicle your vehicle gains 2 maximum speed and Evade Tests made for the vehicle gain +1. Additionally if you are manning a Piloting System you may apply this effect Once per Round for no Action cost."
+    prime_attribute: "reflex"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Desperado (6)
+  desperado:1:
+    tree: "desperado"
+    position: 1
+    name: "Evasion Finesse"
+    description: "You may now take an Evade Action for no Action cost Twice per Session."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  desperado:2:
+    tree: "desperado"
+    position: 2
+    name: "Dexterous Finesse"
+    description: "You may now take an Interact Action Once per Round for no Action cost. Additionally you may now make Light Weapon Attacks using your Reflex Attribute instead of only your Power Attribute."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  desperado:3:
+    tree: "desperado"
+    position: 3
+    name: "Duelists Finesse"
+    description: "You may now enter a Dueling Stance as an Action on your turn. While in this stance you may convert 2 Speed at the end of your turn to gain an additional Reaction that Round. This stance lasts 5 Rounds and may be used Once per Session."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  desperado:4:
+    tree: "desperado"
+    position: 4
+    name: "Counter Finesse"
+    description: "You may now make an Opportunity Attack if you successfully make a Save Test or an Attack misses you. If this Attack Action misses you regain the Reaction used to take it."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  desperado:5:
+    tree: "desperado"
+    position: 5
+    name: "Vigilant Finesse"
+    description: "You may now apply 2 stacks of Advantage to initiative Tests you make. Additionally you may still benefit from defensive Traits, Evade Actions and defensive equipment when targeted by a Hidden Character Once per Round."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  desperado:6:
+    tree: "desperado"
+    position: 6
+    name: "Gamblers Finesse"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now choose to gain up to 2 stacks of advantage on all Attack and Evade Tests you make at the start of your turn until the start of your next turn. All Tests made against you after gaining this bonus gain the same number of Advantage stacks you chose to apply until the start of your next turn."
+    prime_attribute: "reflex"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Traceur (6)
+  traceur:1:
+    tree: "traceur"
+    position: 1
+    name: "Quick Style"
+    description: "You may now take a Dash Action for no Action cost Twice per Session."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  traceur:2:
+    tree: "traceur"
+    position: 2
+    name: "Shade Style"
+    description: "You may now apply Advantage to any Hide Actions you make. Additionally any Locate or Spot Actions taken to detect you are made at Disadvantage."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  traceur:3:
+    tree: "traceur"
+    position: 3
+    name: "Aviator Style"
+    description: "You may now apply Advantage to any Tests you make to jump, balance, slide or otherwise perform acrobatics. Additionally you may treat half your maximum Speed as the distance you may jump without needing to make a Test, this includes both vertically and horizontally. Lastly if you end your turn 4 or more spaces away from where you started your turn Attack Tests against you have 1 stack of Disadvantage."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  traceur:4:
+    tree: "traceur"
+    position: 4
+    name: "Dive Style"
+    description: "You may now take a Reaction to take a Dash Action, any Speed generated this way must be spent in a straight line and any remaining speed is lost once you stop moving. When you do this you may take an Interact Action for no Action cost to Reload or pick up an item during the movement."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  traceur:5:
+    tree: "traceur"
+    position: 5
+    name: "Roots Style"
+    description: "You may now spend 4 Speed to take a Hide Action for no Action cost. You may also move across 2 space wide areas of open space without being revealed if you are currently Hidden."
+    prime_attribute: "reflex"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  traceur:6:
+    tree: "traceur"
+    position: 6
+    name: "Klepto Style"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now take Hide Actions against Characters or storage containers within 1 space of you. When you do this against a Character you must beat a DV of 11 plus their Intuition attribute. On a success you may remove one item from their inventory and place it into your own. You must have room for this item and you must know that they have this item on them. If you do this against a storage container you must beat a DV 13 though some containers may have locks or additional security to determine additional difficulty. On a success you may select an item of your choice from the container and retrieve it. Doing either of these options is undetected if you succeed and if you perform one of the options while Hidden you are undetected even if you fail the Test. You may successfully use this Trait Once every 7 Sessions against another Player Character. You may successfully use this Trait Once per Session against non-player characters and storage containers."
+    prime_attribute: "reflex"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # INTUITION TRAITS (24 total: 6 unclassed + 18 classed)
+  # ============================================================
+
+  # Intuition Unclassed (6)
+  intuition_unclassed:1:
+    tree: "intuition_unclassed"
+    position: 1
+    name: "Predictive Favor"
+    description: "You may now as a Reaction guess if you are going to succeed or fail the next Test you make until the start of your next turn. If your prediction was correct the next Test you make gains Advantage and if your prediction was incorrect the next Test you make gains Disadvantage."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  intuition_unclassed:2:
+    tree: "intuition_unclassed"
+    position: 2
+    name: "Fortunes Favor"
+    description: "You may now apply 2 stacks of Advantage to a Test you make Once per Encounter."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  intuition_unclassed:3:
+    tree: "intuition_unclassed"
+    position: 3
+    name: "Suave Favor"
+    description: "You may now gain a bonus equal to your Intuition Attribute to any Tests related to lying, persuasion, diplomacy or otherwise being social with another Character. This does not apply to player Characters unless all parties involved consent."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  intuition_unclassed:4:
+    tree: "intuition_unclassed"
+    position: 4
+    name: "Insightful Favor"
+    description: "You may now take a Reaction to make an Intuition Test to request any immediately important information that may have been missed in the current scene. When a DM is present this information is dictated by them if in a player only area it is determined by the player the Test was intended for. If no immediate information would be gained you do not spend the use of this Trait. You may only successfully do this Once per Session."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  intuition_unclassed:5:
+    tree: "intuition_unclassed"
+    position: 5
+    name: "Fates Favor"
+    description: "You may now apply 2 stacks of Disadvantage to a Test another Character within 24 spaces of you makes. You may do this Once per Encounter."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  intuition_unclassed:6:
+    tree: "intuition_unclassed"
+    position: 6
+    name: "Faiths Favor"
+    description: "At the start of your turn you may now choose to apply 2 stacks of Disadvantage on Tests you make to grant another Character within 24 spaces Advantage on Tests they make until the start of your next turn."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Officer (6)
+  officer:1:
+    tree: "officer"
+    position: 1
+    name: "Assault Command"
+    description: "You may now take 1 Action on your turn to make a Power or Intuition Test. On a success you grant every Character of your choice within 24 spaces that can see or hear you 2 stacks of Advantage on Tests they make until the start of your next turn. On a failure you grant 1 stack instead. You may do this Once per Encounter."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  officer:2:
+    tree: "officer"
+    position: 2
+    name: "Forward Command"
+    description: "You may now take 1 Action on your turn to make a Power or Intuition Test. On a success you generate 4 speed for any number of Characters within 24 spaces that can see or hear you."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  officer:3:
+    tree: "officer"
+    position: 3
+    name: "Concentrate Command"
+    description: "You may now take 1 Action on your turn to make a Power or Intuition Test. On a success you grant 2 Characters of your choice within 24 spaces that can see or hear you Advantage on Tests they make until the start of your next turn."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  officer:4:
+    tree: "officer"
+    position: 4
+    name: "Reform Command"
+    description: "You may now take 1 Action on your turn to make a Power or Intuition Test. On a success you may apply the effects of a Regroup Action to any number of Characters that can see or hear you within 24 spaces of you instead of just 1. On a failure you apply the Regroup Action as normal."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  officer:5:
+    tree: "officer"
+    position: 5
+    name: "Hold Command"
+    description: "You may now take 1 Action on your turn to make a Power or Intuition Test. On a success you may grant any number of Characters within 24 spaces that can see or hear you a Shelter Action for no Action cost if they can do so."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  officer:6:
+    tree: "officer"
+    position: 6
+    name: "Brutalize Command"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now take 2 Actions on your turn to make a Power or Intuition Test. On a success you grant every Character of your choice within 24 spaces that can see or hear you 2 additional damage on Attacks they make until the start of your next turn. On a failure you grant 1 additional damage instead. You may do this Once per Encounter."
+    prime_attribute: "intuition"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Handler (6)
+  handler:1:
+    tree: "handler"
+    position: 1
+    name: "Tamers Trick"
+    description: "You now gain a non-humanoid companion creature which you can command, this creature is one from your character's homeworld or one they found and trained from their current environment. This creature has 5 HP and 12 Speed with only 1 Action that it may take at the start or end of your own turn. It has the Natural Weapons Trait from the Splice Origin Traits. If you intentionally harm the creature yourself or order it to perform an Action that is immediately harmful it can refuse or abandon you. Any time this creature needs to make a Test it applies half your Intuition Attribute to the Test rounded up. This creature can be trained or replaced once per mainline event at a Disadvantage Mechanics Test. When you do this on a creature you already have you can teach it 1 non-handler Trait that you have that is applicable to the creature and if replacing the creature it may gain 1 Trait more appropriate to the creature instead. This creature may only have a maximum of 1 Trait and a Origin Trait. Lastly you may only have one of these creatures active at a time but may exchange your current creature with one you have already trained in the past once per session. You may assign another character with this Trait to this creature in the event of your character permanently dying."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  handler:2:
+    tree: "handler"
+    position: 2
+    name: "Protectors Trick"
+    description: "You may now apply Disadvantage to any Tests or Saves made by non-humanoid creatures within 12 spaces of you. Additionally if you have a Companion Creature it gains 3 maximum HP."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  handler:3:
+    tree: "handler"
+    position: 3
+    name: "Ecologists Trick"
+    description: "You now gain Advantage on any Tests or Saves you make against non-humanoid creatures. This includes any Tests related to learning information about the creature's patterns, habits or territory it may occupy. Additionally you gain Advantage on any Locate Actions taken to observe natural phenomena such as weather patterns, natural hazards or potentially useful natural resources. Additionally any time a companion creature you have trained is reduced to 0 HP they may automatically stabilize Once per Session."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  handler:4:
+    tree: "handler"
+    position: 4
+    name: "Translators Trick"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test to communicate basic information between yourself and a non-humanoid target. Basic information includes directions, warnings or other forms of communication that a young child could reasonably explain. Additionally you can take 1 Action on your turn to grant a companion creature you have trained 1 Action themselves."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  handler:5:
+    tree: "handler"
+    position: 5
+    name: "Combative Trick"
+    description: "You may now apply Advantage to a Test or Save made by a non-humanoid creature within 12 spaces of you Once per Round. Additionally any Melee Attack damage a companion creature you have trained deals is increased by 1."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  handler:6:
+    tree: "handler"
+    position: 6
+    name: "Weavers Trick"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now spend time studying unknown Flora and Fauna for more detailed information about how they may be used or benefits to keeping their populations stable, how dangerous they may be to humanoid life and other valuable information. When you do this you must take 20 consecutive Actions, 1 minute outside of initiative, without taking damage within 2 spaces of your intended study. Additionally you count as a Chemist when aiding in a research project but cannot start research projects of your own. Lastly your companion creature gains an additional Action at the start of each of its turns."
+    prime_attribute: "intuition"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Hacker (6)
+  hacker:1:
+    tree: "hacker"
+    position: 1
+    name: "Recovery Savvy"
+    description: "You may now take 1 Action on your turn to make an Intuition Test against a digital system within 1 space of you. On a success you repair a software failure, recover deleted information that was not destroyed physically, patch glitches and repair Automata systems. If this is done to an Automata they Heal 2 HP and removes the penalty from a Pulse Savvy Trait if it has yet to be the Automatas turn in initiative. This cannot raise a Character above any health thresholds."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  hacker:2:
+    tree: "hacker"
+    position: 2
+    name: "Pulse Savvy"
+    description: "You may now take 1 Action on your turn to make an Intuition Test against a digital system or Automata within 1 space of you. On a success the target system is disabled until the end of your next turn. On a success against an Automata they lose both of their Actions at the start of their next turn."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  hacker:3:
+    tree: "hacker"
+    position: 3
+    name: "Syncer Savvy"
+    description: "You may now take 1 Action on your turn to Link a digital device you have to a physical location within 1 space of you that houses a digital system such as a server room or the panel of a door. While Linked you may take an Action on your turn to interact with all Linked systems as if you were within 1 space of it. You may have up to 3 Linked systems at a time and creating a new Link while at your maximum requires you to remove a previous link. Links made must be indicated to be present at the location they were placed in some form."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  hacker:4:
+    tree: "hacker"
+    position: 4
+    name: "Vector Savvy"
+    description: "You may now take 1 Action on your turn to attempt analyzing a digital system that is within 1 space of you and identify a weakness in the system by making an Intuition Test. On a success you gain Advantage on all Tests relating to the device until you fail a Test relating to the device. If the device has active protective software you make this initial Test at disadvantage."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  hacker:5:
+    tree: "hacker"
+    position: 5
+    name: "Saboteur Savvy"
+    description: "You may now take 1 Action on your turn to make an Intuition Test against a digital system within 1 space of you. On a success you may gain a total of 4 undetected Actions when interacting with that system. These Actions behave as if you were the owner of the device and allow you to access activity logs, maintenance systems and any base level programming the system uses. You cannot actively access any private information such as messaging, comms or encrypted data without taking another Action and Intuition Test with Disadvantage to do so. After these four Actions on the system you may not target the same system again with this Trait for 7 sessions."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  hacker:6:
+    tree: "hacker"
+    position: 6
+    name: "Network Savvy"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now design and create your own specialized programs or new equipment items using ODE's. Your range for your other Hacker Traits increases by 6. Additionally you may choose to select any number of valid targets within your Hacker Traits ranges, using the same Intuition Test against all valid targets following the rules for success or failure as normal for each target. You may do this Once per Session. Lastly you may attempt to make a Hide Test before using any of your Hacker Traits, on a success you may perform the Trait without being noticed by any Characters that may be present."
+    prime_attribute: "intuition"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Inspector (6)
+  inspector:1:
+    tree: "inspector"
+    position: 1
+    name: "Scene Protocol"
+    description: "You may now spend 40 Actions, 1 minute outside of initiative, to restrict access to a scene by any Characters outside of the area. This prevention extends to a 20 space cube with the edges selected by this Character. While this area is active any Calls for Help, Calls to Arms or other methods of entering the area have their difficulty increased by this Character's Intuition Attribute. Additionally attempts to enter the area outside of initiative requires a Hide Action with a DV equal to 13 plus this Characters Intuition Attribute. On a failure this Character is notified of the breach and may enter the roleplay scene in 2 Rounds no matter their current distance from the scene. This restriction remains active until the next Session and only one of these areas may be created at a time by the same Character."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  inspector:2:
+    tree: "inspector"
+    position: 2
+    name: "Tracking Protocol"
+    description: "When you succeed on a Locate Action you gain the following information even if you did not reveal any Hidden Characters or Objects: You know which way any relevant Characters have traveled in the area, you know if any relevant objects are missing from the area, you know if anything in the area has been sabotaged or trapped. Additionally the Locate DV of any Hidden Objects within 12 spaces is decreased by 2."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  inspector:3:
+    tree: "inspector"
+    position: 3
+    name: "Verification Protocol"
+    description: "You may now spend 40 Actions, 1 minute outside of initiative, to inspect a 6 space area around you with precision. You learn the following things: You know the creator of any objects within the area, you know the basic composition of the objects within the area, you know where the objects within the area were created if relevant and if any Characters within the area are attempting to conceal their identity though you do not know who they are if this is revealed."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  inspector:4:
+    tree: "inspector"
+    position: 4
+    name: "Detection Protocol"
+    description: "When you succeed on a Locate Action when looking for information, hidden objects or otherwise determining patterns of behavior you gain 2 pieces of relevant information instead of 1. Additionally the Locate DV of any Hidden Character within 6 spaces is decreased by 2."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  inspector:5:
+    tree: "inspector"
+    position: 5
+    name: "Interrogation Protocol"
+    description: "You may now take 1 Action on your turn to designate a Character within 6 spaces of you as your focus. You automatically detect if your focus is lying or not. Alternatively you may do this on a recording of a Character talking. You may only have one focus at a time and your focus may make a Intuition Save at the end of each of their turns, or at the end of an emote involving them answering a question you have prompted, which on a success the focus ends. You may only do this Once per Session per Character."
+    prime_attribute: "intuition"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  inspector:6:
+    tree: "inspector"
+    position: 6
+    name: "Connection Protocol"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now enter faction areas with a single weapon that would normally require you to disarm completely, this weapon must be declared publicly at the start of any initiative you enter in such areas. Additionally you become listed as an official liaison for the faction your character is a part of, prioritizing you for any diplomatic interactions that appear during the story. Lastly you may enter restricted areas if they are potentially involved in an investigation you have ongoing at the time, with approval of a DM. These benefits are revoked for 28 sessions if you use any of them to initiate violent actions or sabotage that is discovered within any restricted areas or other faction locale."
+    prime_attribute: "intuition"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # MECHANICS TRAITS (24 total: 6 unclassed + 18 classed)
+  # ============================================================
+
+  # Mechanics Unclassed (6)
+  mechanics_unclassed:1:
+    tree: "mechanics_unclassed"
+    position: 1
+    name: "Academic Craft"
+    description: "You may now apply Advantage on any Intuition or Mechanics non-combat related Tests that involve any information that would be publicly accessible. Additionally you may choose a subcategory of knowledge with approval of a DM that your Character is specialized in such as xenobiology or starship engineering, in that category you gain an additional stack of Advantage for related Tests. You may change this specialty once every 28 sessions. Lastly you count as an additional Character for any scientific Research ODE's if you already fit any prerequisites for it."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  mechanics_unclassed:2:
+    tree: "mechanics_unclassed"
+    position: 2
+    name: "Bureaucratic Craft"
+    description: "You may now take a Call for Help or Call to Arms for no Action cost Once per Session. Additionally you count as an additional Character for any social or political ODE's if you already fit any prerequisites for it."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  mechanics_unclassed:3:
+    tree: "mechanics_unclassed"
+    position: 3
+    name: "Diligent Craft"
+    description: "Any Equipment you have gains +2 maximum durability while it is in your inventory. If you have any Equipment given to you that is missing durability it remains missing that amount of durability when provided to you."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  mechanics_unclassed:4:
+    tree: "mechanics_unclassed"
+    position: 4
+    name: "Edetic Craft"
+    description: "You gain a perfect ability to recall any information you have been presented with if you concentrate on doing so. This allows you to use screenshots of valid roleplay scenes and recall what happened exactly as the roleplay states, in this way you may gain 2 stacks of Advantage for any Tests related to validating genuinely true information you know. Additionally you are able to tell if you are within a virtual reality, actively being mentally altered via chemicals or any other form of sensory modification without needing to make a Test."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  mechanics_unclassed:5:
+    tree: "mechanics_unclassed"
+    position: 5
+    name: "Notary Craft"
+    description: "You may now take 1 Action on your turn to inspect a document within 1 space of you. When you do this you automatically detect any falsified information or if the document has been copied in an unofficial way. Alternatively you may make a Mechanics Test with a DV of your Choice Once per Session, when you do this you may encode information within a document in a way only others with this Trait may be able to decode. To decode information you must make a Mechanics Test and beat the DV of the encoded document unless you have been provided a cypher for it in Character, which requires a screenshot of the cypher being provided to be valid."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  mechanics_unclassed:6:
+    tree: "mechanics_unclassed"
+    position: 6
+    name: "Efficient Craft"
+    description: "You may now make a Mechanics Save with 2 stacks of Disadvantage when Equipment in your inventory loses durability. On a success the amount of durability lost is reduced by 1."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Doctor (6)
+  doctor:1:
+    tree: "doctor"
+    position: 1
+    name: "Surgical Procedure"
+    description: "You may now take 10 Actions to provide medical services to a Character within 1 space of you, including yourself. When you do this you Heal the target 1 HP. This may reattach limbs, return function to damaged organs and be used to cure any physical deformities or mutations by removal."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  doctor:2:
+    tree: "doctor"
+    position: 2
+    name: "Medic Procedure"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test on a Character within 1 space of you. On a success you Heal the target 2 HP. This cannot raise a Character above any health thresholds."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  doctor:3:
+    tree: "doctor"
+    position: 3
+    name: "Emergency Procedure"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test. On a success you may grant any number of Characters within 6 spaces of you 3 Toughness which remains until the end of your next turn. If any of the Characters were at 0 HP when this happens they are instead Stabilized automatically. You may do this successfully Once per Encounter."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  doctor:4:
+    tree: "doctor"
+    position: 4
+    name: "Remedial Procedure"
+    description: "You may now take 2 Actions on your turn to make a Mechanics Test with Disadvantage on a Character within 1 space of you. On a success you Heal the target 1 HP."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  doctor:5:
+    tree: "doctor"
+    position: 5
+    name: "Aid Procedure"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test with Disadvantage on a Character within 1 space of you, including yourself. On a success you Heal the target 1 HP. This cannot raise a Character above any health thresholds."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  doctor:6:
+    tree: "doctor"
+    position: 6
+    name: "Clinical Procedure"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now automatically succeed on any Test related to diagnosing or curing known diseases and illnesses. Additionally any Tests you make using this Class Tree are made at 1 stack of Advantage and any Healing you provide adds 1 to its value. Lastly you count as a Chemist when aiding in a research ODE but cannot start research projects of your own."
+    prime_attribute: "mechanics"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Engineer (6)
+  engineer:1:
+    tree: "engineer"
+    position: 1
+    name: "Fixers Knack"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test against a target within 1 space of you to restore 2 durability to a Vehicle System, Equipment or machine such as a smelter. You may do this Once per Session per Target. Additionally may apply this to an Automata instead and Heal them 1 HP. If the Automata is already at maximum HP they instead gain 2 Toughness until the end of their next turn. This cannot raise a Character above any health thresholds."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  engineer:2:
+    tree: "engineer"
+    position: 2
+    name: "Optimization Knack"
+    description: "You become proficient in Techsuits. You now gain 2 additional inventory slots that may only hold utility equipment in them."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  engineer:3:
+    tree: "engineer"
+    position: 3
+    name: "Innovative Knack"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test to convert a piece of equipment you have temporarily into a different piece of equipment of equal or lesser value while maintaining the equipment's current durability. Additionally you may do this to a vehicle system or other machine to alter its purpose to something else if it would make narrative sense with approval of a DM. This change lasts for 3 turns and at the end the target loses 2 durability."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  engineer:4:
+    tree: "engineer"
+    position: 4
+    name: "Repair Knack"
+    description: "You may now take 10 Actions, 1 minute outside of initiative, to restore 1 durability to a Vehicle System, Equipment or machine such as a smelter that is within 1 space of you. Alternatively you may Heal an Automata using this Trait for 1 HP within the same range."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  engineer:5:
+    tree: "engineer"
+    position: 5
+    name: "Overcharge Knack"
+    description: "You may now take 1 Action on your turn to enhance a vehicle system, equipment or machine such as a smelter within 1 space of you on a successful Mechanics Test. When you do this the target increases its intended effectiveness by half rounded down if applicable until the start of your next turn and it loses 1 durability."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  engineer:6:
+    tree: "engineer"
+    position: 6
+    name: "Fabrication Knack"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now design and create your own vehicles or new equipment items using ODE's. Additionally you can perform and coordinate construction to make additions to pre-existing structures such as planetary bases or faction spacecraft given the approval of the owners of such structures. Lastly you may spend time studying technology not currently accessible to the general population as to be able to replicate it upon finishing research. The time it takes to complete any of these things is proportional to the intensity of the project and may require more than one character with this Trait to complete."
+    prime_attribute: "mechanics"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Chemist (6)
+  chemist:1:
+    tree: "chemist"
+    position: 1
+    name: "Composite Process"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test to determine the effects of a material, chemical or explosive within 1 space of you. When you do this you learn what you may need to do to either make the target more stable to avoid danger or how to alter it to be more aligned to your initial desire. Additionally you may create medicines that can treat non-life threatening diseases and may make medicines that have temporary but non-harmful effects that last a maximum of 24 hours such as changing hair color, eye color, physical presentation of the body and other such changes that provide no system benefits."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  chemist:2:
+    tree: "chemist"
+    position: 2
+    name: "Combustive Process"
+    description: "You become proficient in all Ordinance Weapons. You may now take 1 Action on your turn to make a Mechanics Test to construct or disarm explosive devices within 1 space of you. When you succeed you may create temporary equipment that destroys itself at the start of the next session or disarm an explosive within the same range. When you take an Attack Action using this item it can be done using a Power or Mechanics Test and has a range of 12 spaces. On a success the device explodes dealing 4 damage to the target of the attack and 2 damage to every other character or object within 3 spaces of the target. Damage dealt by this Trait reduces durability of equipment within its range by the same amount. Alternatively you place the explosive on the ground and take an additional Action at any point in the future while within 20 spaces of the explosive to have it activate remotely. You may only have 2 of these explosives made at a time and they use an inventory space to carry."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  chemist:3:
+    tree: "chemist"
+    position: 3
+    name: "Stabilizing Process"
+    description: "You may now take 1 Action on your turn to administer a chemical stabilizer to a Character within 1 space of you. When you do this that Character gains 2 stacks of Advantage on any Saves they make for the next 3 turns."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  chemist:4:
+    tree: "chemist"
+    position: 4
+    name: "Ablative Process"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test against a Character within 1 space of you. On a success you may end the effects of 1 Trait or Equipment that has been applied to them. This effect must be one that has a duration of 10 turns or less to be valid to remove with this Trait."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  chemist:5:
+    tree: "chemist"
+    position: 5
+    name: "Neutralizing Process"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test to neutralize a chemical, explosive or material hazard such as radiation within 1 space of you on a successful Test. This neutralization has to be directed at the source itself such as a nuclear reactor that is leaking, as doing so otherwise would have the hazard only temporarily be alleviated."
+    prime_attribute: "mechanics"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  chemist:6:
+    tree: "chemist"
+    position: 6
+    name: "Creative Process"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may design and create your own cures, chemical compounds and custom equipment made using chemistry. You may additionally spend time studying unknown diseases and compounds not available to the general population to be able to replicate or cure it upon finishing research. The time it takes to complete any of these things is proportional to the intensity of the project and may require more than one character with this Trait to complete."
+    prime_attribute: "mechanics"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # ENDURANCE TRAITS (24 total: 6 unclassed + 18 classed)
+  # ============================================================
+
+  # Endurance Unclassed (6)
+  endurance_unclassed:1:
+    tree: "endurance_unclassed"
+    position: 1
+    name: "Vitality Drill"
+    description: "You may now Heal 1 at the start of each of your turns. This cannot raise a Character above any health thresholds. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  endurance_unclassed:2:
+    tree: "endurance_unclassed"
+    position: 2
+    name: "Tolerance Drill"
+    description: "You become proficient in all Armors except Techsuits. You may now apply Advantage to any Endurance save you make to avoid environmental hazards, resist toxins or to remain conscious in an area with no air. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  endurance_unclassed:3:
+    tree: "endurance_unclassed"
+    position: 3
+    name: "Longevity Drill"
+    description: "When you start your turn with no allies within 12 spaces of you gain 2 Toughness, plus 2 on Evade Tests you make and increase your Defense by 1. These benefits last until the start of your next turn. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  endurance_unclassed:4:
+    tree: "endurance_unclassed"
+    position: 4
+    name: "Fortitude Drill"
+    description: "You may now Once per Session allow a source of Healing to raise you past a health threshold even if that Healing would normally not be able to. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  endurance_unclassed:5:
+    tree: "endurance_unclassed"
+    position: 5
+    name: "Stamina Drill"
+    description: "You may now choose to retain up to half of your maximum Speed rounded up when ending your turn with Speed remaining unspent. Additionally you may reduce damage done to you by 1 for every 2 Speed you spend. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  endurance_unclassed:6:
+    tree: "endurance_unclassed"
+    position: 6
+    name: "Clarity Drill"
+    description: "You may now choose to make an Endurance Test in the place of any other Test. You may do this Once per Encounter. Additionally you gain 1 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: true
+    hp_bonus: 1
+    speed_bonus: 0
+
+  # Laborer (6)
+  laborer:1:
+    tree: "laborer"
+    position: 1
+    name: "Contract Routine"
+    description: "You may now requisition 1 Equipment item at the start of any event that is then removed after that event concludes. This item may not be sold nor traded with any other Characters though may still be used by them during the event it was requisitioned for."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  laborer:2:
+    tree: "laborer"
+    position: 2
+    name: "Manual Routine"
+    description: "You may now remove any movement penalties applied by carrying or using heavy equipment."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  laborer:3:
+    tree: "laborer"
+    position: 3
+    name: "Quarantine Routine"
+    description: "You are always considered to have a Flashlight, Recorder and EVA suit without needing to take inventory slots."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  laborer:4:
+    tree: "laborer"
+    position: 4
+    name: "Menial Routine"
+    description: "You are always considered to have a Cutter, Welder, Maglock Boots and Extinguisher in your inventory without needing to take inventory slots."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  laborer:5:
+    tree: "laborer"
+    position: 5
+    name: "Capacity Routine"
+    description: "You now gain 2 additional inventory slots."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  laborer:6:
+    tree: "laborer"
+    position: 6
+    name: "Industrial Routine"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now designate an ODE as a priority order. When you do this the selected ODE may have Characters participate in working on it without using their weekly ODE participation. Any Character that assists in a priority ODE cannot participate in the same priority ODE again for 7 Sessions. You may assign a new priority ODE Once every 7 Sessions and must communicate with a DM that you are doing so."
+    prime_attribute: "endurance"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Warden (6)
+  warden:1:
+    tree: "warden"
+    position: 1
+    name: "Protectorate Directive"
+    description: "When a willing Character within 2 spaces of you is targeted by something you may use a Reaction to force the triggering effect to target you instead. Additionally you gain 2 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 2
+    speed_bonus: 0
+
+  warden:2:
+    tree: "warden"
+    position: 2
+    name: "Blockade Directive"
+    description: "You now count as a valid space to take the Shelter Action on by any Characters you choose. Additionally you gain 2 maximum HP."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 2
+    speed_bonus: 0
+
+  warden:3:
+    tree: "warden"
+    position: 3
+    name: "Ward Directive"
+    description: "You may now gain Toughness when you make an initiative Test equal to the number of Traits you have. This remains until the end of the initiative it was gained in."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  warden:4:
+    tree: "warden"
+    position: 4
+    name: "Phalanx Directive"
+    description: "You may now take 1 Action on your turn to increase the difficulty of Attack Tests against you and any Characters you choose within 2 spaces of you by 2."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  warden:5:
+    tree: "warden"
+    position: 5
+    name: "Provocation Directive"
+    description: "You may now take 1 Action on your turn to make an Endurance Test against a Character within 24 spaces of you with a DV of 11 plus the target's Intuition Attribute. On a success that Character may not target any Characters other than you with damaging Actions or Traits. This lasts for 3 rounds and you may do this successfully 3 times per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  warden:6:
+    tree: "warden"
+    position: 6
+    name: "Offense Directive"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. When you start your turn with 8 HP or less you gain a plus 1 on Attack Tests until you start your turn with more than 8 HP. When you start your turn with 4 HP or less you gain a plus 1 to damage you deal until you start your turn with more than 4 HP. When you start your turn with 1 HP you gain plus 1 to your Attack Tests and damage until you start your turn with more than 1 HP. While Dying you retain both your Actions every turn."
+    prime_attribute: "endurance"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # Athlete (6)
+  athlete:1:
+    tree: "athlete"
+    position: 1
+    name: "Strength Regimen"
+    description: "You may now apply Advantage to any Power Test you make while not in initiative. Additionally you may add half your Endurance Attribute rounded down to a Power Test 2 times per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  athlete:2:
+    tree: "athlete"
+    position: 2
+    name: "Cognitive Regimen"
+    description: "You may now apply Advantage to any Intuition Test you make while not in initiative. Additionally you may add half your Endurance Attribute rounded down to an Intuition Test 2 times per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  athlete:3:
+    tree: "athlete"
+    position: 3
+    name: "Meditative Regimen"
+    description: "You may now take 1 Action on your turn to remove any non-permanent effect applied to you. You may do this Once per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  athlete:4:
+    tree: "athlete"
+    position: 4
+    name: "Agility Regimen"
+    description: "You may now apply Advantage to any Reflex Test you make while not in initiative. Additionally you may add half your Endurance Attribute rounded down to a Reflex Test 2 times per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  athlete:5:
+    tree: "athlete"
+    position: 5
+    name: "Strategy Regimen"
+    description: "You may now apply Advantage to any Mechanics Test you make while not in initiative. Additionally you may add half your Endurance Attribute rounded down to a Mechanics Test 2 times per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: false
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  athlete:6:
+    tree: "athlete"
+    position: 6
+    name: "Balance Regimen"
+    description: "This Trait requires you to have all 5 other Traits in this Class Tree. You may now apply your other Traits benefits in initiative while at more than 8 HP and they now recharge per Encounter instead of per Session."
+    prime_attribute: "endurance"
+    is_class_bonus: true
+    is_unclassed: false
+    hp_bonus: 0
+    speed_bonus: 0

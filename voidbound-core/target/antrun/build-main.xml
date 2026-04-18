@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <copy file="D:\Windows Library\Desktop\VoidboundTest\PluginDevelopment\VoidboundCore\voidbound-core\target/voidbound-core-1.0.0-SNAPSHOT.jar" todir="D:\Windows Library\Desktop\VoidboundTest\PluginDevelopment\Plugin Builds" />
+  </target>
+</project>

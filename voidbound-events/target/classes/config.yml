@@ -1,0 +1,50 @@
+# VoidboundEvents configuration
+
+# NOTE: weekly-reset-timezone is centralized in VoidboundCore's config.yml
+
+# XP event system configuration
+events:
+  # Global settings (apply to ALL event types)
+  count-type: "messages"              # "messages" or "words"
+  min-words-per-message: 3            # All counted messages must have 3+ words
+  max-weekly-xp: 10                   # Maximum XP a profile can earn per week
+
+  # Progress requirements
+  word-requirement: 10                # If count-type: "words"
+  message-requirement: 10             # If count-type: "messages"
+
+  # ChatControlRed channel filtering
+  # Only count messages from these channels
+  rp-channels:
+    - "say"
+    - "whisper"
+    - "combat"
+    - "DM Event"
+    - "Quiet"
+    - "Shout"
+    - "Event"
+
+  # Anti-spam: seconds between join prompts when re-entering radius
+  join-message-cooldown-seconds: 30
+
+  # Training event configuration
+  training:
+    radius: 20
+    max-duration-minutes: 120
+    xp-per-participant: 1             # Variable XP (1 per participant)
+    max-xp: 4                         # Cap at 4 participants
+    daily-limit-group: "standard"     # Shares daily limit with player-event
+
+  # Player event configuration
+  player-event:
+    radius: 20
+    max-duration-minutes: 120
+    xp-reward: 2                      # Fixed XP reward
+    daily-limit-group: "standard"     # Shares daily limit with training
+
+  # Staff event configuration
+  staff-event:
+    radius: 20
+    max-duration-minutes: 120
+    xp-reward: 4                      # Fixed XP reward
+    daily-limit-group: "staff"        # Independent daily limit

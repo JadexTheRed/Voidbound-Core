@@ -1,0 +1,18 @@
+name: VoidboundEvents
+version: '${project.version}'
+main: com.voidbound.events.VoidboundEvents
+api-version: '1.19'
+description: Collaborative RP event system for the Voidbound PRIME System.
+authors: [Voidbound Staff]
+
+depend:
+  - VoidboundCore
+
+softdepend:
+  - WorldGuard
+
+commands:
+  event:
+    description: XP event system (training/player/staff events)
+    usage: /event <create|join|leave|end|list|log> [args]
+    permission: xp.use

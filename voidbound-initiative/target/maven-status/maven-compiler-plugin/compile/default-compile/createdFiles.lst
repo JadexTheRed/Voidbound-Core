@@ -1,0 +1,6 @@
+com\voidbound\initiative\model\InitiativeSession.class
+com\voidbound\initiative\InitiativeManager.class
+com\voidbound\initiative\commands\InitiativeCommand.class
+com\voidbound\initiative\model\Participant.class
+com\voidbound\initiative\InitiativePlugin.class
+com\voidbound\initiative\display\InitiativeScoreboard.class

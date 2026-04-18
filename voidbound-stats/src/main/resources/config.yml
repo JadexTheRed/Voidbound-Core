@@ -1,0 +1,11 @@
+# VoidboundStats configuration
+# XP and HP stats system
+
+# NOTE: max-weekly-xp is configured in VoidboundCore's config.yml
+# and exposed via StorageService.getMaxWeeklyXp()
+
+# HP settings
+hp:
+  # HP passive healing occurs daily at midnight via DailyResetEvent
+  # Healing rules are enforced by core StorageService
+  passive-heal-enabled: true

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.voidbound</groupId>
+        <artifactId>voidbound-core-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>voidbound-api</artifactId>
+    <packaging>jar</packaging>
+    <name>VoidboundCore API</name>
+    <description>
+        Thin API jar for VoidboundCore. Other plugins depend on this at compile time.
+        Contains VoidboundProvider interface, VoidboundAPI static facade, ProfileSnapshot, and ProfileField.
+        Declares Paper API as 'provided' because VoidboundAPI calls Bukkit.getServicesManager() at runtime.
+    </description>
+
+    <dependencies>
+        <!-- Paper API — provided at runtime by the server, not bundled -->
+        <dependency>
+            <groupId>io.papermc.paper</groupId>
+            <artifactId>paper-api</artifactId>
+            <version>${paper.version}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+</project>

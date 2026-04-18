@@ -1,0 +1,13 @@
+# VoidboundDice Configuration
+
+# Default broadcast range in blocks (used when ChatControlRed is not available)
+# This matches the "Local" and "Say" channel range in ChatControlRed
+default-range: 20
+
+# When ChatControlRed is available, dice rolls automatically broadcast to:
+# - The player's current writing channel
+# - Respecting that channel's range settings (if any)
+# - Global channels broadcast to all players in that channel
+#
+# When ChatControlRed is not available, falls back to proximity-based broadcasting
+# using the default-range setting above.

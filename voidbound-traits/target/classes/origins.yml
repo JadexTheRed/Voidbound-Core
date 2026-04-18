@@ -1,0 +1,370 @@
+# Voidbound PRIME System - Origin Traits
+# Standard: 2 per origin (16 total)
+# Automata pool: 6 traits (pick 2)
+# Splice Genetic Attunement pool: 16 traits (pick 1)
+# Source: Extras/prime_extracted.txt
+
+origins:
+  # ============================================================
+  # SLIP ORIGIN TRAITS
+  # ============================================================
+  slip_dissolution:
+    origin_key: "slip"
+    name: "Dissolution"
+    description: "When you generate a character with this Origin you may pick what P.R.I.M.E bonus this Trait provides 1 to and may switch which bonus is applied any time this Trait triggers its secondary effect. When this character would be reduced to 0 HP with no remaining ways to gain HP, die or otherwise be pushed to the point of mental, physical or emotional breaking they immediately dissolve in a field of electrostatics. When this happens they return to life at the start of a new Session regaining all their HP and refreshing all their Traits. Where they return to life is determined by a DM but it cannot be in a location they would immediately die again such as a cave with no exit or over a pit of acid."
+    prime_attribute: "variable"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  slip_reclamation:
+    origin_key: "slip"
+    name: "Reclamation"
+    description: "When you generate a character with this Origin you may pick 1 Origin Trait from any other Origin. This Trait becomes a copy of the chosen Trait including its Prime Attribute bonus, you gain the appearance of the chosen Origin, you gain the HP of the chosen Origin, you gain the Speed of the chosen Origin. When this character's Dissolution Trait triggers its secondary effect and the character revives this Trait may choose a new Origin Trait for it to become a copy of. When this happens the character may have difficulty remembering specifics of their previous life and gain additional memories that feel like they were always the ones they had though this is up to the Player and cannot be forced onto them."
+    prime_attribute: "variable"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # VHERAL ORIGIN TRAITS
+  # ============================================================
+  vheral_temporal_echo:
+    origin_key: "vheral"
+    name: "Temporal Echo"
+    description: "You may now as a Reaction select a character within 24 spaces of you. Once per Turn when a selected character takes an Action you may negate the Action they take, this includes any repercussions that Action would have had if you chose to use this ability on an allied character as a vision of their failure flashes in your mind warning them against it. This may only be used Once per Encounter per character."
+    prime_attribute: "intuition"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  vheral_cosmic_adaptations:
+    origin_key: "vheral"
+    name: "Cosmic Adaptations"
+    description: "This character does not need to breathe, only needs to eat and drink once per week, can exist in a vacuum without a suit and may move omnidirectionally while in a null gravity zone. Additionally they may choose to hover in the air while in an area of gravity by remaining within 2 spaces of any solid structure even if that surface is not the ground. Lastly this character cannot take damage from falling."
+    prime_attribute: "endurance"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # DREADSPAWN ORIGIN TRAITS
+  # ============================================================
+  dreadspawn_dreadstep:
+    origin_key: "dreadspawn"
+    name: "Dreadstep"
+    description: "When another character takes a Locate or Spot Action while you are Hidden they automatically fail unless they are within 12 spaces of you."
+    prime_attribute: "reflex"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  dreadspawn_secondspawn:
+    origin_key: "dreadspawn"
+    name: "Secondspawn"
+    description: "You may now take 2 Actions on your turn to shift into your Secondspawn form. This form is the same Origin of your character's mother and cannot be detected as false unless a genetic Test is performed on the character in some way. While in this form you may temporarily replace this Trait with one of the Origin Traits the character's mother had. This form lasts for two Encounters and can only be shifted into Once per Session."
+    prime_attribute: "endurance"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # IZAN ORIGIN TRAITS
+  # ============================================================
+  izan_hyperion_knowledge:
+    origin_key: "izan"
+    name: "Hyperion Knowledge"
+    description: "When making a Test of any kind this character may choose to convert the Tests type to Intuition instead. This may be done 3 times per Session."
+    prime_attribute: "intuition"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  izan_cognitive_reactualization:
+    origin_key: "izan"
+    name: "Cognitive Reactualization"
+    description: "You may now take 1 Action on your turn to activate a Sleep state for 2 turns including the turn this Trait was activated. After taking this Action you automatically end your current turn, lose your Actions and Reactions until the end of the second turn of this state. If you take any damage, are forcibly moved or have a status effect applied to you during this state it immediately ends. If you successfully end your second turn while in this state refresh all per Encounter, Event and Session Traits except this one. You may do this successfully Once per Session."
+    prime_attribute: "intuition"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # AUTOMATA POOL TRAITS (pick 2)
+  # ============================================================
+  automata_mechanized_adaptation:
+    origin_key: "automata"
+    name: "Mechanized Adaptation"
+    description: "This trait provides no direct effects but counts as having 1 Trait of every Prime Attribute as shown above."
+    prime_attribute: "all"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  automata_mechanized_blitz:
+    origin_key: "automata"
+    name: "Mechanized Blitz"
+    description: "You may now as a Reaction take 4 unavoidable damage to activate a Blitz state for 3 turns including the turn this Trait was activated. While in this Blitz state you cannot be stunned, gain 1 additional Action per turn and gain 4 maximum Speed. This may be done Once per Session."
+    prime_attribute: "power"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  automata_mechanized_guardian:
+    origin_key: "automata"
+    name: "Mechanized Guardian"
+    description: "When this Character or another within 6 spaces of them would take damage they may use a Reaction to negate the damage done entirely, alongside any secondary effects Twice per Encounter."
+    prime_attribute: "reflex"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  automata_mechanized_precision:
+    origin_key: "automata"
+    name: "Mechanized Precision"
+    description: "When making a Intuition or Mechanics Test this character may choose to automatically succeed even after making a failed Test as a Reaction, this may only be done Once per Encounter."
+    prime_attribute: "intuition"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  automata_mechanized_integration:
+    origin_key: "automata"
+    name: "Mechanized Integration"
+    description: "You may now take 2 Actions on your turn to subsume a piece of equipment, digital storage device or piece of technology within 1 space that is no larger than a 2 space cube. While the target is subsumed it cannot be disarmed, cannot be accessed by any other characters and can be used by the Automata even if previously they were unable to. This lasts until the Automata chooses to subsume a new target ejecting the previous target from themselves in an adjacent space or they take 1 Action to eject the currently subsumed item without replacing it."
+    prime_attribute: "mechanics"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  automata_mechanized_plating:
+    origin_key: "automata"
+    name: "Mechanized Plating"
+    description: "You may now gain 1 Soak even when not wearing Armor."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # TEKKORIN ORIGIN TRAITS
+  # ============================================================
+  tekkorin_tinkering_hands:
+    origin_key: "tekkorin"
+    name: "Tinkering Hands"
+    description: "You may now take 2 Actions on your turn to create a piece of Equipment that can copy any Trait you or a character within 2 spaces of you possesses, as long as they are willing—except for Tinkering Hands. Alternatively, this Equipment can copy any currently approved item that is not character-specific. While a character has this item in their inventory, they may use the copied Trait as if it were their own. You may have up to two of these items at a time. They automatically destroy themselves at the end of an event or the start of the next Session, whichever comes first."
+    prime_attribute: "mechanics"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  tekkorin_engineers_spark:
+    origin_key: "tekkorin"
+    name: "Engineers Spark"
+    description: "You may now take 1 Action on your turn to make a Mechanics Test against a technological object or vehicle within 1 space of you. When you do this you may repair, temporarily hack or control the object you selected. This hacking or control only lasts until the character is no longer within 1 space of the selected object. Additionally this character gains Advantage on Tests to identify the function of unknown technology. Lastly this character may make a Disadvantage Mechanics Test Once per Session to attempt making a blueprint of any technology they have control over, which can be replicated using their Tinkering Hands Trait any time after they successfully make the Test. This blueprint is an item that if lost the character can no longer replicate that specific technology."
+    prime_attribute: "mechanics"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # TELLURIAN ORIGIN TRAITS
+  # ============================================================
+  tellurian_adaptability:
+    origin_key: "tellurian"
+    name: "Adaptability"
+    description: "When you generate a character with this Trait, select a non-origin Trait from the Prime Traits list that they must still fill the requirements to take. This Trait is then added as an additional Origin Trait and may be changed Once per Session. You may also automatically succeed on a Test made using a non-Origin trait Once per Session. During any Scene or event where conflict would arise such as PvP or at the start of an event you must announce the Trait selected by this effect publicly."
+    prime_attribute: "intuition"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  tellurian_plagiarize:
+    origin_key: "tellurian"
+    name: "Plagiarize"
+    description: "Any time a Trait of any kind, except Dreadspawn and Automata Traits, is used by an unhidden character within 12 spaces of your character you may make an Intuition Test with Advantage as a Reaction. On a success you may add the Trait to your character as an additional Origin Trait unless they do not fill the requirements of that Trait which prevents them from taking it entirely. This lasts until the end of the current Session. If the Trait selected is a Trait you already have, this Test automatically succeeds."
+    prime_attribute: "intuition"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # SPLICE ORIGIN TRAITS
+  # ============================================================
+  splice_natural_weapons:
+    origin_key: "splice"
+    name: "Natural Weapons"
+    description: "You gain 2 natural Light Melee Weapons that require no hands to wield and cannot be disarmed. When making basic attacks with these weapons you gain Advantage on the attack Test. If you use a Trait that generates an Attack or modifies an Attack Test this Advantage is negated for that instance."
+    prime_attribute: "power"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_genetic_attunement:
+    origin_key: "splice"
+    name: "Genetic Attunement"
+    description: "When you generate a character with this Trait, select one Splice Trait from the Genetic Attunement Trait list. This trait becomes the selected Trait."
+    prime_attribute: "endurance"
+    is_pool_trait: false
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # SPLICE GENETIC ATTUNEMENT POOL TRAITS (pick 1)
+  # Land Type (4)
+  # ============================================================
+  splice_land_swiftstride:
+    origin_key: "splice"
+    name: "Swiftstride"
+    description: "You now gain 2 maximum Speed. Any character with a Trait from the Land Type list can additionally take 1 Action on their turn to transform into their hybrid animal form. This form gains 1 speed but cannot use any equipment, weapons, tools or take Actions that would require their hands They may take 2 Actions to change back to their humanoid form."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 2
+
+  splice_land_enhanced_senses:
+    origin_key: "splice"
+    name: "Enhanced Senses"
+    description: "When making a Locate or Spot Test you cannot gain disadvantage from natural conditions such as darkness, rain, loud noises or other forms of environmental effects. This does not apply to conditions applied by equipment or other Traits. Any character with a Trait from the Land Type list can additionally take 1 Action on their turn to transform into their hybrid animal form. This form gains 1 speed but cannot use any equipment, weapons, tools or take Actions that would require their hands They may take 2 Actions to change back to their humanoid form."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_land_territorial:
+    origin_key: "splice"
+    name: "Territorial"
+    description: "You may now perform a special ritual derived from your upbringing to mark an area as your territory. This ritual takes an hour in character and may only be applied to locations fully owned or controlled by your character. If another character with this trait joins in your ritual both territories are combined and their effects are shared between the characters. While within the bounds or a maximum of 10 spaces away from a designated territory you are a part of you gain Advantage on all combat related Tests. This remains until you are reduced to 4 HP or lower and is regained if you return to 8 HP or more while within the defined areas. Any character with a Trait from the Land Type list can additionally take 1 Action on their turn to transform into their hybrid animal form. This form gains 1 speed but cannot use any equipment, weapons, tools or take Actions that would require their hands They may take 2 Actions to change back to their humanoid form."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_land_pack_mentality:
+    origin_key: "splice"
+    name: "Pack Mentality"
+    description: "You gain 1 Speed at the start of your turn for every character within 12 spaces of you that also have Pack Mentality. If no characters with Pack Mentality are within 12 spaces you instead deal 1 additional damage with your Natural Weapons Trait. Any character with a Trait from the Land Type list can additionally take 1 Action on their turn to transform into their hybrid animal form. This form gains 1 speed but cannot use any equipment, weapons, tools or take Actions that would require their hands They may take 2 Actions to change back to their humanoid form."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # SPLICE GENETIC ATTUNEMENT POOL TRAITS
+  # Water Type (4)
+  # ============================================================
+  splice_water_bioluminescence:
+    origin_key: "splice"
+    name: "Bioluminescence"
+    description: "You may now take 1 Action on your turn to emit a light around you that illuminates an area of 3 spaces which allows this character and other characters to see within the designated area. Additionally, once per Session this character may take a Reaction to emit a much brighter flash of light that blinds all characters within 6 spaces of them until the end of their next turn. Any character with a Trait from the Water Type list can breathe underwater and hold their breath for 30 minutes."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_water_amphibious:
+    origin_key: "splice"
+    name: "Amphibious"
+    description: "This character cannot have movement or Test penalties applied to them by any liquid they are moving through, submersed or otherwise. Additionally this character has Advantage when making Tests against another character that does not have the Amphibious Trait or some other effect that allows them to move freely in liquid while the characters are submerged or standing in at least shin high liquid. Any character with a Trait from the Water Type list can breathe underwater and hold their breath for 30 minutes."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_water_frenzy:
+    origin_key: "splice"
+    name: "Frenzy"
+    description: "At the start of this character's turn they can declare they are going into a Frenzy state as a Reaction. When they enter this state they must move their maximum speed towards the nearest character they are aware of and then designate that character as their Frenzy Target. Once per Turn when this character makes a successful Melee Attack Test they must make an additional Melee Attack Free Action against their Frenzy Target. While in this state this Character must take Melee Attack Actions against their Frenzy Target if that target is within your Melee Range. If not within Melee Range, they must move up to their maximum Speed towards their Frenzy Target. While in this state this Character cannot take Reactions that are not triggered by their Frenzy Target. This state lasts until the Frenzy Target is at 0 HP or dead at the start of this character's turn. Any character with a Trait from the Water Type list can breathe underwater and hold their breath for 30 minutes."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_water_school_mentality:
+    origin_key: "splice"
+    name: "School Mentality"
+    description: "At the start of this character's turn they gain 1 Toughness for every character within 12 spaces of you that also have School Mentality. This remains until the start of your next turn. If there are no characters within 12 spaces of you that have School Mentality you gain 1 Speed instead. Any character with a Trait from the Water Type list can breathe underwater and hold their breath for 30 minutes."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # SPLICE GENETIC ATTUNEMENT POOL TRAITS
+  # Sky Type (4)
+  # ============================================================
+  splice_sky_hawk_eyed:
+    origin_key: "splice"
+    name: "Hawk Eyed"
+    description: "When taking the Locate Action the Test is made at Advantage. Any character with a Trait from the Sky Type list gains the ability to glide instead of falling. Gliding allows the character to move their speed through the air in any direction except vertically instead of immediately falling to the ground; they descend by 10 spaces at the end of their turn. While gliding this character cannot take Actions that would require the use of their hands."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_sky_aerial_mastery:
+    origin_key: "splice"
+    name: "Aerial Mastery"
+    description: "This character has fully formed wings that allow them to maintain flight instead of simply glide. This character can remain in the air at the end of each of their turns without descending by making a Endurance Save with Advantage, if they fail they descend 10 spaces like normal and cannot attempt to make the Endurance Save until they spend at least one full turn on the ground or on a solid object to rest. Each time the Endurance Save is made after the first, it gains a stack of Disadvantage that remains until the Character fails the save or spends one full turn on the ground to rest. Any character with a Trait from the Sky Type list gains the ability to glide instead of falling. Gliding allows the character to move their speed through the air in any direction except vertically instead of immediately falling to the ground; they descend by 10 spaces at the end of their turn. While gliding this character cannot take Actions that would require the use of their hands."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_sky_raptor_instincts:
+    origin_key: "splice"
+    name: "Raptor Instincts"
+    description: "When this character lands after gliding they gain Advantage on all combat related Tests until the end of their next turn. Any character with a Trait from the Sky Type list gains the ability to glide instead of falling. Gliding allows the character to move their speed through the air in any direction except vertically instead of immediately falling to the ground; they descend by 10 spaces at the end of their turn. While gliding this character cannot take Actions that would require the use of their hands."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_sky_flock_mentality:
+    origin_key: "splice"
+    name: "Flock Mentality"
+    description: "You gain +1 to Initiative Tests for every character within 12 spaces of you that also have Flock Mentality. If there are no characters within 12 spaces of you that have Flock Mentality you instead can immediately move a number of spaces equal to your speed before any initiative is resolved. Any character with a Trait from the Sky Type list gains the ability to glide instead of falling. Gliding allows the character to move their speed through the air in any direction except vertically instead of immediately falling to the ground; they descend by 10 spaces at the end of their turn. While gliding this character cannot take Actions that would require the use of their hands."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  # ============================================================
+  # SPLICE GENETIC ATTUNEMENT POOL TRAITS
+  # Plant Type (4)
+  # ============================================================
+  splice_plant_regrowth:
+    origin_key: "splice"
+    name: "Regrowth"
+    description: "You may take 2 Actions on your turn to enter a Regrowth State. If you take any damage, are forcibly moved or have a status effect applied to you during this state it immediately ends. If you start your next turn while still in this state, regain half your maximum HP rounded up which may Heal you past both 4 HP and 8 HP if applicable and remove any negative statuses applied to you during the encounter. You may only use this successfully Once per Encounter. Any character with a Trait from the Plant Type list may take 1 Action on their turn to restore 1 HP to any plant, which removes diseases and acts as a fertilizer. This may also be used on other characters with a Plant Type Trait including yourself which may raise the target's HP above 8 if applicable but they may only benefit from it Once per Session."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_plant_longevity:
+    origin_key: "splice"
+    name: "Longevity"
+    description: "You may as a Reaction spread out across the ground until the start of your next turn. While spread out like such you cannot be targeted by any hostile combat effects. At the start of your next turn you may immediately move 10 spaces in any direction. You may only do this Once per Session. Any character with a Trait from the Plant Type list may take 1 Action on their turn to restore 1 HP to any plant, which removes diseases and acts as a fertilizer. This may also be used on other characters with a Plant Type Trait including yourself which may raise the target's HP above 8 if applicable but they may only benefit from it Once per Session."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_plant_genesis:
+    origin_key: "splice"
+    name: "Genesis"
+    description: "You may now take 1 Action on your Turn to refresh 1 Encounter, Event or Session Trait that is not this one. You may only do this Once per Session and gain 2 Toughness for 3 turns when you do so. Any character with a Trait from the Plant Type list may take 1 Action on their turn to restore 1 HP to any plant, which removes diseases and acts as a fertilizer. This may also be used on other characters with a Plant Type Trait including yourself which may raise the target's HP above 8 if applicable but they may only benefit from it Once per Session."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
+
+  splice_plant_grove_mentality:
+    origin_key: "splice"
+    name: "Grove Mentality"
+    description: "If at the end of your turn this character has not used any of their Speed they gain a +1 to all Evade Tests they make for every other character within 12 spaces of you that also have Grove Mentality. If you start your turn with no characters within 12 spaces of you that have Grove Mentality you instead may take the Shelter Action as a Free Action in the direction you are facing even without cover. Any character with a Trait from the Plant Type list may take 1 Action on their turn to restore 1 HP to any plant, which removes diseases and acts as a fertilizer. This may also be used on other characters with a Plant Type Trait including yourself which may raise the target's HP above 8 if applicable but they may only benefit from it Once per Session."
+    prime_attribute: "endurance"
+    is_pool_trait: true
+    hp_bonus: 0
+    speed_bonus: 0
